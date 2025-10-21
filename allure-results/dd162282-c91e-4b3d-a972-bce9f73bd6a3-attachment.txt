@@ -1,0 +1,12 @@
+{
+  id: 'ff8081819782e69e019a0874f77222eb',
+  name: 'iphone 33',
+  createdAt: '2025-10-21T20:27:54.610+00:00',
+  data: {
+    year: 2025,
+    price: 1849.99,
+    'CPU model': 'Intel Core i44',
+    'Hard disk size': '4 TB'
+  }
+}
+🆔 Object ID: ff8081819782e69e019a0874f77222eb

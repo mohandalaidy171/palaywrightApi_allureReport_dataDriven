@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","1910","Verify add new user","chromium","Tue Oct 21 23:27:54 EET 2025","passed","Tue Oct 21 23:27:55 EET 2025","","LoginTest.spec.ts","",""
+"","520","Verify get user by id","chromium","Tue Oct 21 23:27:33 EET 2025","passed","Tue Oct 21 23:27:34 EET 2025","","LoginTest.spec.ts","",""
+"","767","Verify get all users","chromium","Tue Oct 21 23:27:19 EET 2025","passed","Tue Oct 21 23:27:20 EET 2025","","LoginTest.spec.ts","",""
+"","519","Verify put user","chromium","Tue Oct 21 23:28:45 EET 2025","passed","Tue Oct 21 23:28:45 EET 2025","","LoginTest.spec.ts","",""
